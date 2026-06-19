@@ -1,0 +1,56 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button.active {
+    outline: 3px solid orange;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(20, 30px);
+    width: max-content;
+    margin: auto;
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+.wall {
+    background-color: black;
+}
+
+.start {
+    background-color: green;
+}
+
+.end {
+    background-color: red;
+}
+
+.visited {
+    background-color: skyblue;
+}
+
+.path {
+    background-color: yellow;
+}
+
+.weight {
+    background-color: orange;
+}
